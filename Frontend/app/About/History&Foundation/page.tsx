@@ -115,7 +115,7 @@ export default function AboutGurukulam() {
           HERO
       ====================================================== */}
 
-      <section className="relative px-4 md:px-8 lg:px-16 pt-6 md:pt-10 pb-20">
+      <section className="relative px-4 md:px-8 lg:px-16 pt-6 md:pt-10 pb-6 md:pb-8">
 
         <div className="max-w-7xl mx-auto">
 
@@ -252,7 +252,7 @@ export default function AboutGurukulam() {
           INTRODUCTION
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-16 md:py-24">
+      <section className="px-4 md:px-8 lg:px-16 pt-8 pb-12 md:pt-10 md:pb-16">
 
         <div className="max-w-6xl mx-auto">
 
@@ -347,7 +347,7 @@ export default function AboutGurukulam() {
           STATS
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-10">
+      <section className="px-4 md:px-8 lg:px-16 pt-4 pb-8 md:pt-6 md:pb-10">
 
         <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
 
@@ -392,7 +392,7 @@ export default function AboutGurukulam() {
           PHILOSOPHY
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-24">
+      <section className="px-4 md:px-8 lg:px-16 py-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -465,7 +465,7 @@ export default function AboutGurukulam() {
           WHY CHOOSE
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20">
+      <section className="px-4 md:px-8 lg:px-16 py-10">
 
         <div className="max-w-7xl mx-auto">
 
@@ -540,7 +540,7 @@ export default function AboutGurukulam() {
           MISSION & VISION
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20">
+      <section className="px-4 md:px-8 lg:px-16 py-10">
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6">
 
@@ -604,7 +604,7 @@ export default function AboutGurukulam() {
           GALLERY
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20">
+      <section className="px-4 md:px-8 lg:px-16 py-10">
 
         <div className="max-w-7xl mx-auto">
 

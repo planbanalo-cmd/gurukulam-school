@@ -156,7 +156,7 @@ export default function FacultyPage() {
     <div className="min-h-screen bg-[#F6F4EE] overflow-hidden">
       {/* HERO SECTION */}
       <section
-        className="relative py-20 px-4 md:px-10 lg:px-20 bg-cover bg-center"
+        className="relative py-10 px-4 md:px-10 lg:px-20 bg-cover bg-center"
         style={{
           backgroundImage:
             "url('/images/faculty/faculty-bg.jpg')",
@@ -255,16 +255,16 @@ export default function FacultyPage() {
 
             {/* GROUP IMAGE */}
             <div className="relative w-full flex items-center justify-center rounded-[30px] overflow-hidden shadow-2xl border border-[#D8C98D]/40 py-4">
-              <Image
-                src="/images/Faculty/PrePrimary/GroupPrePrimary.jpeg"
-                alt="Faculty Group"
-                width={1200}
-                height={800}
-                loading="lazy"
-                placeholder="blur"
-                blurDataURL="/images/Faculty/PrePrimary/GroupPrePrimary.jpeg"
-                className="w-full h-auto object-contain"
-              />
+        <div className="w-full overflow-hidden rounded-3xl">
+  <Image
+    src="/images/Faculty/PrePrimary/GroupPrePrimary.jpeg"
+    alt="Pre-Primary Wing Teachers"
+    width={1200}
+    height={700}
+    loading="lazy"
+    className="w-full h-[600px] object-cover object-center"
+  />
+</div>
             </div>
             {/* TEACHERS */}
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">

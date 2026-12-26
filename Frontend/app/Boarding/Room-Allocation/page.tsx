@@ -149,18 +149,18 @@ export default function RoomAllocationPage() {
 
                 {/* Heading */}
 
-                <motion.h1
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3 }}
-                  className="mt-7 text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[1.05] tracking-tight"
-                >
-                  Room Allocation
-                  <br />
-                  <span className="text-[#E4CC6F]">
-                    & Accommodation
-                  </span>
-                </motion.h1>
+               <motion.h1
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 0.3 }}
+  className="mt-7 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.15] tracking-tight"
+>
+  Room Allocation
+  <br />
+  <span className="text-[#E4CC6F] font-semibold">
+    & Accommodation
+  </span>
+</motion.h1>
 
                 <motion.p
                   initial={{ opacity: 0, y: 20 }}
@@ -214,7 +214,7 @@ export default function RoomAllocationPage() {
           INTRODUCTION
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-15">
 
         <div className="max-w-6xl mx-auto">
 
@@ -336,7 +336,7 @@ export default function RoomAllocationPage() {
     BOARDING ROOMS GALLERY
 ====================================================== */}
 
-<section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+<section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-15">
 
   <div className="max-w-7xl mx-auto">
 
@@ -636,7 +636,7 @@ export default function RoomAllocationPage() {
           FEATURES
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+     <section className="px-4 md:px-8 lg:px-16 pb-8 md:pb-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -724,7 +724,7 @@ export default function RoomAllocationPage() {
           ROOM ALLOCATION PROCESS
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20 md:py-28 bg-white/50">
+      <section className="px-4 md:px-8 lg:px-16 pt-8 pb-12 md:pt-12 md:pb-12 bg-white/50">
 
         <div className="max-w-6xl mx-auto">
 
@@ -817,7 +817,7 @@ export default function RoomAllocationPage() {
           BOARDER KIT
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20 md:py-28">
+      <section className="px-4 md:px-8 lg:px-16 pt-8 pb-12 md:pt-12 md:pb-15">
 
         <div className="max-w-6xl mx-auto">
 
@@ -1007,7 +1007,7 @@ export default function RoomAllocationPage() {
           RESPONSIBILITY SECTION
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -1086,7 +1086,7 @@ export default function RoomAllocationPage() {
           FINAL CTA
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-10">
+      <section className="px-4 md:px-8 lg:px-16 pb-15">
 
         <div className="max-w-5xl mx-auto text-center">
 
