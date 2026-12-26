@@ -31,12 +31,12 @@ Every child is a spark of brilliance – here, we make them shine.`,
         },
 
         {
-            name: "Vice Principal",
-            fullName: "Mr. Narender Soni",
-            img: "/images/Leader&Management/VicePrincipal.jpeg",
+            name: "HOD PHYSICS",
+            fullName: "Mr. Tularam ",
+            img: "/images/Leader&Management/HOD.jpeg",
             exp: "17+ Years",
             quote: "Igniting minds, shaping hearts, and building leaders for tomorrow.",
-            title: "Message from Vice Principal",
+            title: "Message from HOD Physics",
             message: `Education is not merely the transmission of knowledge—it is the awakening of minds, the shaping of character, and the building of a future filled with purpose. At our school, we believe that every child carries within them a world of possibilities, and our vision is to unlock that potential through care, creativity, and courage.
 
 We aim to create an environment where learning is not confined to textbooks but extends to experiences that build confidence, compassion, and critical thinking. Our mission is to nurture young minds who can dream fearlessly, think deeply, and act responsibly.
@@ -68,8 +68,8 @@ Let us continue to dream together, work together, and grow together — for the 
 
         {
             name: "School coordinator",
-            fullName: "Mrs. Monika Gaur",
-            img: "/images/Leader&Management/SchoolCoordinator.jpeg",
+            fullName: "ABC",
+            img: "",
             exp: "30 years of experience",
             quote: " Believe in your potential, stay curious, and remember that every small effort you make today builds the foundation for your success tomorrow.",
             title: "From the Coordinator’s Desk",
@@ -198,7 +198,7 @@ Together, we are not just building students; we are building the leaders and thi
                             <motion.img
                                 whileHover={{ scale: 1.03 }}
                                 transition={{ duration: 0.6 }}
-                                src="/images/Leader&Management/Group.jpeg"
+                                src=""
                                 alt="Leadership Team"
                                 className="w-full h-full object-cover rounded-3xl"
                             />

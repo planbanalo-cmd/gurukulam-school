@@ -286,7 +286,7 @@ export default function ChairmanMessage() {
             >
 
               <Image
-                src="/images/Leader&Management/CEO.jpeg"
+                src=""
                 alt="Mr. CP Braham Prakash Yadav, CEO of Gurukulam The School"
                 fill
                 priority
