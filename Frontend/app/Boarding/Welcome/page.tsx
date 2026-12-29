@@ -118,7 +118,7 @@ export default function BoardingPage() {
           HERO
       ====================================================== */}
 
-      <section className="relative px-4 md:px-8 lg:px-16 pt-8 md:pt-12 pb-20 md:pb-28">
+      <section className="relative px-4 md:px-8 lg:px-16 pt-8 md:pt-12 pb-10 md:pb-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -274,7 +274,7 @@ export default function BoardingPage() {
           INTRO
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-10 md:pb-15">
 
         <div className="max-w-6xl mx-auto">
 
@@ -398,7 +398,7 @@ export default function BoardingPage() {
           HIGHLIGHTS
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-10 md:pb-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -494,7 +494,7 @@ export default function BoardingPage() {
           WHY BOARDING
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20 md:py-28 bg-white/50">
+      <section className="px-4 md:px-8 lg:px-16 py-10 md:py-15 bg-white/50">
 
         <div className="max-w-7xl mx-auto">
 
@@ -603,7 +603,7 @@ export default function BoardingPage() {
           SAFETY / CARE SECTION
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 py-20 md:py-28">
+      <section className="px-4 md:px-8 lg:px-16 py-10 md:py-15">
 
         <div className="max-w-7xl mx-auto">
 
@@ -742,7 +742,7 @@ export default function BoardingPage() {
           BOARDING JOURNEY
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-10 md:pb-15">
 
         <div className="max-w-6xl mx-auto">
 
@@ -865,7 +865,7 @@ export default function BoardingPage() {
           DAILY ROUTINE CTA
       ====================================================== */}
 
-      <section className="px-4 md:px-8 lg:px-16 pb-20 md:pb-28">
+      <section className="px-4 md:px-8 lg:px-16 pb-10 md:pb-15">
 
         <div className="max-w-7xl mx-auto">
 

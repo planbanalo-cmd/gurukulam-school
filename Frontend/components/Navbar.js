@@ -350,10 +350,10 @@ const handleLogout = () => {
                                 <ChevronDown className="w-3 h-3 xl:w-4 xl:h-4" />
                             </div>
                             <ul className="absolute left-0 top-full mt-0 hidden group-hover:block bg-white text-black shadow-lg rounded w-40 xl:w-48 z-50 text-xs xl:text-sm">
-                                <Link href="/Hostel/Welcome"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Welcome</li></Link>
-                                <Link href="/Hostel/Room-Allocation"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Room Allocation</li></Link>
-                                <Link href="/Hostel/Academic-Support"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Academic Support</li></Link>
-                                <Link href="/Hostel/Daily-Schedule"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Daily Schedule</li></Link>
+                                <Link href="/Boarding/Welcome"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Welcome</li></Link>
+                                <Link href="/Boarding/Room-Allocation"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Room Allocation</li></Link>
+                                <Link href="/Boarding/Academic-Support"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Academic Support</li></Link>
+                                <Link href="/Boarding/Daily-Schedule"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Daily Schedule</li></Link>
 
                             </ul>
                         </li>
@@ -545,10 +545,10 @@ const handleLogout = () => {
                                     </button>
                                     {hostelOpen && (
                                         <ul className="pl-4 mt-2 flex flex-col gap-2 text-xs sm:text-sm text-black">
-                                            <Link href="/Hostel/Welcome" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Welcome</li></Link>
-                                            <Link href="/Hostel/Room-Allocation" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Room Allocation</li></Link>
-                                            <Link href="/Hostel/Academic-Support" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Academic Support</li></Link>
-                                            <Link href="/Hostel/Daily-Schedule" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Daily Schedule</li></Link>
+                                            <Link href="/Boarding/Welcome" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Welcome</li></Link>
+                                            <Link href="/Boarding/Room-Allocation" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Room Allocation</li></Link>
+                                            <Link href="/Boarding/Academic-Support" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Academic Support</li></Link>
+                                            <Link href="/Boarding/Daily-Schedule" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Daily Schedule</li></Link>
 
 
 
