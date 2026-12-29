@@ -31,8 +31,8 @@ Every child is a spark of brilliance – here, we make them shine.`,
         },
 
         {
-            name: "HOD PHYSICS",
-            fullName: "Mr. Tularam ",
+            name: "ADMIN HEAD",
+            fullName: "Er. Tula Ram ",
             img: "/images/Leader&Management/HOD.jpeg",
             exp: "17+ Years",
             quote: "Igniting minds, shaping hearts, and building leaders for tomorrow.",
@@ -259,8 +259,8 @@ Together, we are not just building students; we are building the leaders and thi
                         {/* 📝 TEXT SIDE */}
                         <div>
 
-                            <h2 className="text-4xl font-extrabold mb-6 bg-gradient-to-r from-[#156445] to-[#296236] bg-clip-text text-transparent">
-                                Chairman’s Vision
+                            <h2 className="text-3xl font-extrabold mb-6 bg-gradient-to-r from-[#156445] to-[#296236] bg-clip-text text-transparent">
+                                A MAN OF VALUE & VISION
                             </h2>
 
                             {/* 🎥 WORD REVEAL */}
@@ -283,9 +283,9 @@ Together, we are not just building students; we are building the leaders and thi
                             {/* ✍️ SIGNATURE */}
                             <div className="mt-8">
                                 <p className="text-2xl font-semibold text-[#156445] tracking-wide">
-                                    — Chairman Name
+                                   Mr. Braham Prakash Yadav 
                                 </p>
-                                <p className="text-sm text-gray-500">Founder & Visionary</p>
+                                <p className="text-sm text-gray-500">Ex-Indian Army</p>
                             </div>
 
                         </div>
@@ -294,7 +294,7 @@ Together, we are not just building students; we are building the leaders and thi
             </section>
 
             {/* 🎬 TEAM MEMBERS SECTION */}
-            <section className="max-w-6xl mx-auto mb-20 px-4">
+            <section className="max-w-6xl mx-auto mb-10 px-4">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                     {members.map((m, i) => (
                         <motion.div

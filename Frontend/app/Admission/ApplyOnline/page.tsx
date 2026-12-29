@@ -87,6 +87,7 @@ export default function ApplyOnlinePage() {
     const phoneNumber = '919996007479';
 
     const whatsappMessage = `
+*WELCOME TO GURUKULAM THE SCHOOL*
 *NEW ONLINE ADMISSION ENQUIRY*
 *GURUKULAM THE SCHOOL*
 

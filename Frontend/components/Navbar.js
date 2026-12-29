@@ -10,7 +10,7 @@ export default function Navbar() {
     const [aboutOpen, setAboutOpen] = useState(false);
     const [admissionOpen, setAdmissionOpen] = useState(false);
     const [acadamicOpen, setAcadamicOpen] = useState(false);
-    const [boardingOpen, setBoardingOpen] = useState(false);
+    const [hostelOpen, setHostelOpen] = useState(false);
     const [eventsOpen, setEventsOpen] = useState(false);
     const [galleryOpen, setGalleryOpen] = useState(false);
     const [achivementOpen, setAchivementOpen] = useState(false);
@@ -49,140 +49,235 @@ const handleLogout = () => {
         <>
 
             {/* Top Bar */}
-            <div className="sticky top-0 z-40 relative 
-    bg-[linear-gradient(120deg,#F5F1E8_0%,#eef5f1_40%,#f9f7f2_70%,#F5F1E8_100%)] 
-    backdrop-blur-md border-b border-[#7B9B68]/20 overflow-hidden">
+           
+<div
+  className="sticky top-0 z-40 relative
+  bg-[linear-gradient(120deg,#F5F1E8_0%,#eef5f1_40%,#f9f7f2_70%,#F5F1E8_100%)]
+  backdrop-blur-md border-b border-[#7B9B68]/20 overflow-hidden"
+>
+  {/* 🌟 Glow Background */}
+  <div className="absolute inset-0 pointer-events-none">
+    <div
+      className="absolute top-0 left-1/4 w-[300px] h-[300px]
+      bg-[#156445]/10 blur-3xl rounded-full"
+    ></div>
 
-                {/* 🌟 Glow Background */}
-                <div className="absolute inset-0 pointer-events-none">
-                    <div className="absolute top-0 left-1/4 w-[300px] h-[300px] 
-        bg-[#156445]/10 blur-3xl rounded-full"></div>
+    <div
+      className="absolute bottom-0 right-1/4 w-[250px] h-[250px]
+      bg-[#E4CC6F]/10 blur-3xl rounded-full"
+    ></div>
+  </div>
 
-                    <div className="absolute bottom-0 right-1/4 w-[250px] h-[250px] 
-        bg-[#E4CC6F]/10 blur-3xl rounded-full"></div>
-                </div>
+  {/* Main Header */}
+  <div
+    className="relative w-full flex flex-col gap-3 sm:gap-4
+    lg:flex-row items-center justify-between
+    py-2 sm:py-3 lg:py-4 px-3 sm:px-4 lg:px-6"
+  >
 
-                <div className="relative w-full flex flex-col gap-3 sm:gap-4 lg:flex-row items-center justify-between 
-      py-2 sm:py-3 lg:py-4 px-3 sm:px-4 lg:px-6">
+    {/* Logo + Title */}
+    <div
+      className="flex items-center gap-2 sm:gap-3
+      w-full lg:w-auto justify-between lg:justify-start"
+    >
+      <div className="flex items-center gap-2 sm:gap-3">
 
-                    {/* Logo + Title */}
-                    <div className="flex items-center gap-2 sm:gap-3 w-full lg:w-auto justify-between lg:justify-start">
+        {/* Clickable Logo - Homepage */}
+        <Link href="/" className="shrink-0">
+          <div
+            className="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20
+            lg:w-24 lg:h-24 rounded-full overflow-hidden
+            border border-[#7B9B68]/30 shadow-sm
+            hover:scale-105 transition-transform duration-300"
+          >
+            <Image
+              src="/images/Gurukulamlogo.jpeg"
+              alt="Gurukulam The School Logo"
+              width={100}
+              height={100}
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </Link>
 
-                        <div className="flex items-center gap-2 sm:gap-3">
+        {/* School Title */}
+        <div className="flex flex-col">
+          <h1
+            className="text-sm sm:text-base md:text-xl lg:text-3xl
+            font-extrabold leading-tight
+            bg-gradient-to-r from-[#156445] via-[#0D6453] to-[#296236]
+            bg-clip-text text-transparent"
+          >
+            GURUKULAM <span className="hidden sm:inline">THE SCHOOL</span>
+          </h1>
 
-                            {/* Logo */}
-                            <div className="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 lg:w-24 lg:h-24 
-            rounded-full overflow-hidden border border-[#7B9B68]/30 shadow-sm">
-                                <Image
-                                    src="/images/Gurukulamlogo.jpeg"
-                                    alt="Logo"
-                                    width={100}
-                                    height={100}
-                                    className="w-full h-full object-cover"
-                                />
-                            </div>
+          <p
+            className="text-xs sm:text-sm md:text-base lg:text-lg
+            font-semibold text-[#156445]/90"
+          >
+            CREATING EXCELLENCE TOGETHER
+          </p>
+        </div>
+      </div>
 
-                            {/* Title */}
-                            <div className="flex flex-col">
-                                <h1 className="text-sm sm:text-base md:text-xl lg:text-3xl font-extrabold leading-tight 
-              bg-gradient-to-r from-[#156445] via-[#0D6453] to-[#296236] 
-              bg-clip-text text-transparent">
-                                    GURUKULAM <span className="hidden sm:inline">THE SCHOOL</span>
-                                </h1>
+      {/* Mobile Menu Button */}
+      <button
+        onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        className="lg:hidden p-2 rounded-md bg-[#E4CC6F]
+        hover:bg-[#CFAF5C] shadow transition"
+        aria-label="Toggle mobile menu"
+      >
+        {mobileMenuOpen ? (
+          <X className="w-5 h-5 text-[#0D6453]" />
+        ) : (
+          <Menu className="w-5 h-5 text-[#0D6453]" />
+        )}
+      </button>
+    </div>
 
-                                <p className="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-[#156445]/90">
-                                    CREATING EXCELLENCE TOGETHER
-                                </p>
-                            </div>
-                        </div>
+    {/* Contact Section */}
+    <div className="flex items-center gap-3 sm:gap-4 w-full lg:w-auto">
 
-                        {/* Mobile Menu Button */}
-                        <button
-                            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                            className="lg:hidden p-2 rounded-md bg-[#E4CC6F] hover:bg-[#CFAF5C] shadow transition"
-                        >
-                            {mobileMenuOpen ? (
-                                <X className="w-5 h-5 text-[#0D6453]" />
-                            ) : (
-                                <Menu className="w-5 h-5 text-[#0D6453]" />
-                            )}
-                        </button>
-                    </div>
+      {/* Phone Icon */}
+      <div
+        className="p-2.5 sm:p-3 rounded-full
+        bg-[linear-gradient(135deg,#eef5f1,#f5f1e8)]
+        border border-[#7B9B68]/20 shadow-inner
+        animate-[callPulse_2s_infinite] sm:animate-none"
+      >
+        <Phone className="w-6 h-6 sm:w-7 sm:h-7 text-[#156445]" />
+      </div>
 
+      {/* Contact Numbers */}
+      <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
 
-                    {/* Contact */}
-                    {/* Contact */}
-                    <div className="flex items-center gap-3 sm:gap-4 w-full lg:w-auto">
+        <a
+          href="tel:9996007479"
+          className="text-[#156445] font-semibold
+          text-sm sm:text-base md:text-lg hover:underline"
+        >
+          9996007479
+        </a>
 
-                        {/* Icon */}
-                        <div className="
-    p-2.5 sm:p-3 rounded-full 
-    bg-[linear-gradient(135deg,#eef5f1,#f5f1e8)] 
-    border border-[#7B9B68]/20
-    shadow-inner
+        <span className="hidden sm:inline text-gray-400">|</span>
 
-    animate-[callPulse_2s_infinite] sm:animate-none
-  ">
-                            <Phone className="w-6 h-6 sm:w-7 sm:h-7 text-[#156445]" />
-                        </div>
+        <a
+          href="tel:9996009098"
+          className="text-[#156445] font-semibold
+          text-sm sm:text-base md:text-lg hover:underline"
+        >
+          9996009098
+        </a>
 
-                        {/* Numbers */}
-                        <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+      </div>
+    </div>
 
-                            <a
-                                href="tel:9996007479"
-                                className="text-[#156445] font-semibold text-sm sm:text-base md:text-lg hover:underline"
-                            >
-                                9996007479
-                            </a>
+    {/* Desktop Buttons */}
+    <div className="hidden lg:flex items-center gap-3">
 
-                            <span className="hidden sm:inline text-gray-400">|</span>
+      {/* Hostel Button */}
+      <Link
+        href="/Boarding/Welcome"
+        className="relative inline-flex items-center justify-center
+        overflow-hidden rounded-lg
+        bg-gradient-to-r from-[#E4CC6F] via-[#DCC15F] to-[#CFAF5C]
+        text-[#0D6453] px-6 py-2.5
+        font-extrabold text-sm xl:text-base tracking-wide
+        border border-[#156445]/30
+        shadow-md hover:shadow-lg
+        transition-all duration-300 hover:scale-105"
+      >
+        HOSTEL Available
+      </Link>
 
-                            <a
-                                href="tel:9996009098"
-                                className="text-[#156445] font-semibold text-sm sm:text-base md:text-lg hover:underline"
-                            >
-                                9996009098
-                            </a>
-
-                        </div>
-                    </div>
-
-                    {/* Desktop Button */}
-                    <button className="hidden lg:block relative overflow-hidden
+      {/* Admission Open Button */}
+      <Link
+        href="/Admission/ApplyOnline"
+        className="relative inline-flex items-center justify-center
+        overflow-hidden rounded-lg
         bg-gradient-to-r from-[#156445] via-[#0D6453] to-[#296236]
-        text-white px-5 lg:px-6 py-2 rounded-lg 
-        font-bold text-sm xl:text-base 
-        shadow-md hover:shadow-lg 
-        transition-all duration-300">
+        text-white px-6 py-2.5
+        font-extrabold text-sm xl:text-base tracking-wide
+        border border-[#E4CC6F]/70
+        shadow-[0_0_10px_rgba(21,100,69,0.7),0_0_25px_rgba(21,100,69,0.5)]
+        hover:shadow-[0_0_15px_rgba(228,204,111,0.9),0_0_35px_rgba(21,100,69,0.8)]
+        transition-all duration-300 hover:scale-105
+        animate-[admissionGlow_2s_ease-in-out_infinite]
+        group"
+      >
+        {/* Pulsing Background */}
+        <span className="absolute inset-0 bg-white/10 animate-pulse"></span>
 
-                        <span className="relative z-10">ADMISSION OPEN</span>
+        {/* Shine Effect */}
+        <span
+          className="absolute inset-0
+          bg-gradient-to-r from-transparent via-white/30 to-transparent
+          -translate-x-full group-hover:translate-x-full
+          transition-transform duration-1000"
+        ></span>
 
-                        {/* Shine Effect */}
-                        <span className="absolute inset-0 
-          bg-gradient-to-r from-transparent via-white/20 to-transparent 
-          translate-x-[-100%] hover:translate-x-[100%] 
-          transition duration-700"></span>
-                    </button>
-                </div>
+        {/* Button Content */}
+        <span className="relative z-10 flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-[#E4CC6F] animate-ping"></span>
+          ADMISSION OPEN
+        </span>
+      </Link>
 
-                {/* Mobile Button */}
-                <div className="lg:hidden px-3 sm:px-4 pb-3 relative">
-                    <button className="w-full relative overflow-hidden
-        bg-gradient-to-r from-[#156445] via-[#0D6453] to-[#296236]
-        text-white px-4 py-2 rounded-lg 
-        font-bold text-sm 
-        shadow-md transition-all duration-300">
+    </div>
+  </div>
 
-                        <span className="relative z-10">ADMISSION OPEN</span>
+  {/* Mobile Buttons */}
+  <div className="lg:hidden px-3 sm:px-4 pb-3 relative flex gap-2">
 
-                        <span className="absolute inset-0 
-          bg-gradient-to-r from-transparent via-white/20 to-transparent 
-          translate-x-[-100%] hover:translate-x-[100%] 
-          transition duration-700"></span>
-                    </button>
-                </div>
-            </div>
+    {/* Mobile Hostel Button */}
+    <Link
+      href="/Boarding/Welcome"
+      className="flex-1 relative flex items-center justify-center
+      overflow-hidden
+      bg-gradient-to-r from-[#E4CC6F] via-[#DCC15F] to-[#CFAF5C]
+      text-[#0D6453] px-3 py-2.5 rounded-lg
+      font-extrabold text-sm
+      border border-[#156445]/30 shadow-md
+      active:scale-95 hover:shadow-lg
+      transition-all duration-300"
+    >
+      HOSTEL Available
+    </Link>
+
+    {/* Mobile Admission Button */}
+    <Link
+      href="/Admission/ApplyOnline"
+      className="flex-[2] relative flex items-center justify-center
+      overflow-hidden
+      bg-gradient-to-r from-[#156445] via-[#0D6453] to-[#296236]
+      text-white px-3 py-2.5 rounded-lg
+      font-extrabold text-sm
+      border border-[#E4CC6F]/70 shadow-md
+      active:scale-95 transition-all duration-300
+      animate-[admissionGlow_2s_ease-in-out_infinite]
+      group"
+    >
+      {/* Background Pulse */}
+      <span className="absolute inset-0 bg-white/10 animate-pulse"></span>
+
+      {/* Shine Effect */}
+      <span
+        className="absolute inset-0
+        bg-gradient-to-r from-transparent via-white/20 to-transparent
+        -translate-x-full group-hover:translate-x-full
+        transition-transform duration-700"
+      ></span>
+
+      {/* Button Text */}
+      <span className="relative z-10 flex items-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-[#E4CC6F] animate-ping"></span>
+        ADMISSION OPEN
+      </span>
+    </Link>
+
+  </div>
+</div>
+
 
             {/* Navigation Menu */}
             <nav className="sticky top-auto lg:sticky z-30" style={{ backgroundColor: '#156445' }}>
@@ -248,17 +343,17 @@ const handleLogout = () => {
                             </ul>
                         </li>
 
-                        {/* Boarding House Dropdown */}
+                        {/* Hostel Dropdown */}
                         <li className="relative group text-white cursor-pointer px-1 xl:px-2 py-2 rounded transition duration-200 hover:scale-105 whitespace-nowrap hover-nav-item">
                             <div className="flex items-center gap-1">
-                                <span className="text-xs xl:text-base">BOARDING</span>
+                                <span className="text-xs xl:text-base">HOSTEL</span>
                                 <ChevronDown className="w-3 h-3 xl:w-4 xl:h-4" />
                             </div>
                             <ul className="absolute left-0 top-full mt-0 hidden group-hover:block bg-white text-black shadow-lg rounded w-40 xl:w-48 z-50 text-xs xl:text-sm">
-                                <Link href="/Boarding/Welcome"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Welcome</li></Link>
-                                <Link href="/Boarding/Room-Allocation"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Room Allocation</li></Link>
-                                <Link href="/Boarding/Academic-Support"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Academic Support</li></Link>
-                                <Link href="/Boarding/Daily-Schedule"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Daily Schedule</li></Link>
+                                <Link href="/Hostel/Welcome"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Welcome</li></Link>
+                                <Link href="/Hostel/Room-Allocation"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Room Allocation</li></Link>
+                                <Link href="/Hostel/Academic-Support"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Academic Support</li></Link>
+                                <Link href="/Hostel/Daily-Schedule"><li className="px-3 xl:px-4 py-2 border-b cursor-pointer hover-dropdown-item">Daily Schedule</li></Link>
 
                             </ul>
                         </li>
@@ -439,21 +534,21 @@ const handleLogout = () => {
 
 
 
-                                {/* Mobile Boarding House */}
+                                {/* Mobile Hostel */}
                                 <li className="py-3 border-b text-black">
                                     <button
-                                        onClick={() => setBoardingOpen(!boardingOpen)}
+                                        onClick={() => setHostelOpen(!hostelOpen)}
                                         className="w-full flex justify-between items-center text-black hover-mobile-button"
                                     >
-                                        <span>BOARDING HOUSE</span>
-                                        <ChevronDown className={`w-4 h-4 transition-transform ${boardingOpen ? 'rotate-180' : ''}`} />
+                                        <span>HOSTEL</span>
+                                        <ChevronDown className={`w-4 h-4 transition-transform ${hostelOpen ? 'rotate-180' : ''}`} />
                                     </button>
-                                    {boardingOpen && (
+                                    {hostelOpen && (
                                         <ul className="pl-4 mt-2 flex flex-col gap-2 text-xs sm:text-sm text-black">
-                                            <Link href="/Boarding/Welcome" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Welcome</li></Link>
-                                            <Link href="/Boarding/Room-Allocation" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Room Allocation</li></Link>
-                                            <Link href="/Boarding/Academic-Support" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Academic Support</li></Link>
-                                            <Link href="/Boarding/Daily-Schedule" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Daily Schedule</li></Link>
+                                            <Link href="/Hostel/Welcome" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Welcome</li></Link>
+                                            <Link href="/Hostel/Room-Allocation" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Room Allocation</li></Link>
+                                            <Link href="/Hostel/Academic-Support" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Academic Support</li></Link>
+                                            <Link href="/Hostel/Daily-Schedule" onClick={handleMobileNav}><li className="py-1 text-black hover-mobile-dropdown">Daily Schedule</li></Link>
 
 
 
